@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Options Trading Mastery | Compounding Secrets by Nayan Bahua</title>
+<meta name="description" content="A 12-week, self-paced options training program for Indian markets, with quizzes and checklists.">
+<meta name="robots" content="noindex"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Options Mastery"><link rel="apple-touch-icon" href="icon.png"><link rel="icon" href="icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--card:light-dark(#f7f7f8,#1e2023);--ink:light-dark(#0c0d0e,#eceded);--dim:light-dark(#54585e,#a2a6ac);--line:light-dark(#c6c9ce,#363a3f);--up:light-dark(#0a6b43,#58cf98);--down:light-dark(#b83800,#ff7a3d)}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{scroll-padding-top:calc(72px + env(safe-area-inset-top));-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Geist,system-ui,sans-serif;overflow-x:clip;overflow-wrap:break-word}
+.w{max-width:820px;margin:auto;padding-inline:max(16px,env(safe-area-inset-left)) max(16px,env(safe-area-inset-right))}
+button,input{font:inherit;color:inherit}button{cursor:pointer;min-height:44px}a{color:inherit;text-underline-offset:3px;text-decoration-color:var(--dim)}
+:focus-visible{outline:3px solid #ff4f00;outline-offset:2px}
+.js .v:not(.on){display:none}
+header{padding-block:calc(28px + env(safe-area-inset-top)) 12px}
+h1{font-size:clamp(36px,9vw,60px);line-height:1.05;font-weight:500;letter-spacing:-.03em;margin:0;text-wrap:balance}
+h1 span{display:block;font-size:max(17px,.36em);letter-spacing:-.01em;line-height:1.3;color:var(--up);font-weight:600;margin-top:8px}
+header p{margin:14px 0 0;color:var(--dim)}
+h2,h3{font-size:22px;line-height:1.25;font-weight:600;letter-spacing:-.01em;margin:40px 0 8px}
+p{margin:0 0 14px}ul,ol{padding-left:22px;margin:0 0 16px}li{margin-bottom:8px}strong{font-weight:600}
+.note{color:var(--dim);font-size:15px}
+.f{border-left:3px solid var(--up);padding:8px 14px;margin:0 0 8px;background:var(--card);font-weight:500}.f+p:not(.f){margin-top:16px}
+.plan{list-style:none;padding:0;margin:0 0 32px;border-top:1px solid var(--ink)}.plan li{margin:0;border-bottom:1px solid var(--line)}
+.plan a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;padding:15px 0;text-decoration:none}.plan strong{font-size:19px;line-height:1.3;grid-column:1}
+.wk{color:var(--dim);font-size:14px;grid-column:1}.g{color:var(--dim);font-size:15px;grid-column:1/-1}.sc{grid-column:2;grid-row:1/3;align-self:center;font-weight:500;font-variant-numeric:tabular-nums;font-size:15px;color:var(--dim)}
+.ok{color:var(--up)!important}.no{color:var(--down)!important}
+.jump{position:sticky;top:0;z-index:2;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;background:var(--bg);border-bottom:1px solid var(--ink);margin-inline:-16px;padding:calc(10px + env(safe-area-inset-top)) 16px 10px}
+.jump a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:var(--card);text-decoration:none;font-size:15px;font-weight:500}
+table{border-collapse:collapse;width:100%;margin:0 0 20px;font-size:16px;font-variant-numeric:tabular-nums}th,td{text-align:left;vertical-align:top;padding:11px 14px 11px 0;border-bottom:1px solid var(--line)}th{font-size:14px;font-weight:500;color:var(--dim)}td:first-child{font-weight:500}.two td:first-child{width:44%}
+@media(max-width:700px){.wide thead{display:block;position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.wide,.wide tbody,.wide tr,.wide td{display:block}.wide{border-top:1px solid var(--line)}.wide tr{border-bottom:1px solid var(--line);padding:12px 0}.wide td{border:0;padding:2px 0}
+.wide td:not(:first-child){display:grid;grid-template-columns:104px minmax(0,1fr);gap:10px}.wide td:not(:first-child)::before{content:attr(data-l);color:var(--dim);font-size:14px;line-height:1.75}.wide td:first-child:not(:empty)~td:empty{display:none}.wide td:first-child{font-size:17px}.wide td:first-child:empty::before{content:attr(data-l);color:var(--dim);font-size:14px}}
+fieldset{border:0;border-top:1px solid var(--line);margin:0;padding:18px 0 14px}legend{float:left;width:100%;padding:0;margin-bottom:10px;font-weight:500}legend b{font-weight:600}legend+*{clear:both}
+.quiz label{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:center;min-height:48px;padding:8px 12px;margin-bottom:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);cursor:pointer}
+.quiz input{position:absolute;opacity:0;pointer-events:none}.quiz label span{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;border:1px solid var(--line);font-size:14px;font-weight:600}.quiz em{font-style:normal}
+.quiz label:has(:checked){border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}.quiz label:has(:checked) span{background:var(--ink);color:var(--bg);border-color:var(--ink)}.quiz label:has(:focus-visible){outline:3px solid #ff4f00;outline-offset:2px}
+.done label{cursor:default}.quiz label.r{border-color:var(--up);box-shadow:inset 0 0 0 1px var(--up)}.quiz label.r span{background:var(--up);border-color:var(--up);color:var(--bg)}.quiz label.x{border-color:var(--down);box-shadow:inset 0 0 0 1px var(--down)}.quiz label.x span{background:var(--down);border-color:var(--down);color:var(--bg)}
+.quiz label.r em::after{content:" Correct answer";color:var(--up);font-size:14px;font-weight:600;margin-left:4px}.quiz label.x em::after{content:" Your answer";color:var(--down);font-size:14px;font-weight:600;margin-left:4px}
+.why{margin:4px 0 0;color:var(--dim);font-size:16px}.res{font-size:20px;font-weight:600;margin:18px 0 12px}.res:empty{display:none}
+.row{display:flex;gap:10px;flex-wrap:wrap}.main{border:1px solid var(--ink);background:var(--ink);color:var(--bg);border-radius:8px;padding:0 20px;font-weight:500;min-height:48px}.plain{border:1px solid var(--line);border-radius:8px;background:var(--card);padding:0 16px;min-height:48px}
+.ck{list-style:none;padding:0;border-top:1px solid var(--line)}.ck li{margin:0;border-bottom:1px solid var(--line)}.ck label{display:flex;gap:14px;padding:13px 0;cursor:pointer}.ck input{flex:none;width:22px;height:22px;margin:2px 0 0;accent-color:#0a6b43}.ck :checked+span{color:var(--dim)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:44px 0 8px}.pn a{border:1px solid var(--line);border-radius:8px;background:var(--card);padding:12px 14px;text-decoration:none;font-weight:500;line-height:1.35}.pn small{display:block;color:var(--dim);font-size:14px;font-weight:400}.pn a:last-child{text-align:right}
+details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}summary{padding:14px 0;font-weight:600;font-size:18px;cursor:pointer;min-height:44px}
+footer{border-top:1px solid var(--ink);margin-top:44px;padding-block:22px calc(84px + env(safe-area-inset-bottom));color:var(--dim);font-size:15px}
+#tabs{display:flex;position:fixed;inset:auto 0 0;z-index:3;background:var(--card);border-top:1px solid var(--ink);padding-bottom:env(safe-area-inset-bottom);justify-content:center}
+#tabs a{flex:1;max-width:205px;display:grid;place-items:center;min-height:54px;font-weight:500;font-size:16px;color:var(--dim);text-decoration:none;border-top:3px solid transparent}#tabs [aria-current]{color:var(--ink);border-top-color:#ff4f00}
+</style></head><body>
+<script>document.documentElement.className='js'</script>
+<main class="w">
+{{VIEWS}}
+</main>
+<footer class="w"><p>Compounding Secrets by Nayan Bahua. This is education, not investment advice. Rules quoted are as of December 2026, so check them against the exchange or your broker.</p>
+<p>Your quiz scores and checklist are saved only in this browser. <button class="plain" id="wipe">Clear my progress</button></p>
+<p><a href="https://naystar2020.github.io/com-sec-NB/">Policy impact tracker</a> and <a href="https://naystar2020.github.io/com-sec-NB/chart-analyser/">chart pattern analyser</a></p></footer>
+<nav id="tabs" aria-label="Main"><a href="#home">Program</a><a href="#m1" id="tm">Module 1</a><a href="#answers">Answers</a><a href="#sources">Sources</a></nav>
+<script>
+(function(){
+var Q={{QUIZZES}},K='options-mastery-v1',S={q:{},c:{},m:'m1'};
+try{var o=JSON.parse(localStorage.getItem(K));if(o&&o.q&&o.c)S=o}catch(e){}
+function save(){try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}}
+function all(s,r){return [].slice.call((r||document).querySelectorAll(s))}
+var names={home:'Options Trading Mastery',answers:'Quiz answers',sources:'Sources'};
+function route(){
+  var h=location.hash.slice(1)||'home',v=h.split('-')[0],el=document.getElementById(v==='res'?'sources':v);
+  if(!el||!el.classList.contains('v')){el=document.getElementById('home');h='home'}
+  all('.v').forEach(function(x){x.classList.toggle('on',x===el)});
+  if(/^m\d$/.test(el.id)){S.m=el.id;save()}
+  var tm=document.getElementById('tm');tm.href='#'+S.m;tm.textContent='Module '+S.m.slice(1);
+  all('#tabs a').forEach(function(a){if(a.hash==='#'+el.id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  document.title=(names[el.id]||'Module '+el.id.slice(1))+' | Compounding Secrets by Nayan Bahua';
+  var t=h!==el.id&&document.getElementById(h);if(t)t.scrollIntoView();else scrollTo(0,0);
+}
+function scores(){
+  all('.sc').forEach(function(s){var r=S.q[s.dataset.s];s.className='sc';s.textContent='';
+    if(r&&r.n!=null){s.textContent='Quiz '+r.n+'/'+Q[s.dataset.s].a.length;s.classList.add(r.n>=Q[s.dataset.s].pass?'ok':'no')}});
+  all('#answers table:first-of-type tbody tr').slice(0,7).forEach(function(tr,i){var id=i<6?String(i+1):'c',r=S.q[id],d=tr.children;
+    d[2].textContent=r&&r.n!=null?r.n+'/'+Q[id].a.length:'Not taken';d[3].textContent=r&&r.d||''});
+}
+function paint(f,jump){
+  var id=f.dataset.q,r=S.q[id]||{},a=r.a||[],done=r.n!=null,z=Q[id];
+  f.classList.toggle('done',done);
+  all('fieldset',f).forEach(function(fs,i){all('label',fs).forEach(function(l){var p=l.firstChild;p.checked=a[i]===p.value;p.disabled=done;
+    l.classList.toggle('r',done&&p.value===z.a[i]);l.classList.toggle('x',done&&p.checked&&p.value!==z.a[i])});
+    fs.querySelector('.why').hidden=!done});
+  var m=f.querySelector('.res');m.className='res'+(done?(r.n>=z.pass?' ok':' no'):'');
+  m.textContent=done?r.n+' out of '+z.a.length+(r.n>=z.pass?'. Passed.':'. The pass mark is '+z.pass+'. Re-read the chapters behind each miss.'):'';
+  f.querySelector('.main').hidden=done;f.querySelector('.again').hidden=!done;
+  if(jump)m.scrollIntoView({block:'center'});
+}
+all('.quiz').forEach(function(f){var id=f.dataset.q,z=Q[id];
+  f.addEventListener('change',function(e){var r=S.q[id]=S.q[id]||{a:[]};r.a[all('fieldset',f).indexOf(e.target.closest('fieldset'))]=e.target.value;save()});
+  f.addEventListener('submit',function(e){e.preventDefault();var r=S.q[id]||{a:[]},left=[];
+    for(var i=0;i<z.a.length;i++)if(!r.a[i])left.push(i);
+    if(left.length){var m=f.querySelector('.res');m.className='res no';m.textContent='Still to answer: '+left.map(function(i){return i+1}).join(', ');return}
+    r.n=z.a.split('').filter(function(x,i){return x===r.a[i]}).length;r.d=new Date().toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'});
+    S.q[id]=r;save();paint(f,true);scores()});
+  f.querySelector('.again').addEventListener('click',function(){delete S.q[id];save();paint(f);scores();document.getElementById(f.closest('.v').id+'-quiz').scrollIntoView()});
+  paint(f)});
+function checks(){all('.ck input').forEach(function(c){c.checked=!!S.c[c.dataset.c]})}
+all('.ck input').forEach(function(c){c.addEventListener('change',function(){S.c[c.dataset.c]=c.checked;save()})});
+document.getElementById('wipe').addEventListener('click',function(){if(confirm('Clear all quiz scores and checklist ticks on this device?')){S={q:{},c:{},m:'m1'};save();all('.quiz').forEach(function(f){paint(f)});checks();scores();route()}});
+checks();scores();addEventListener('hashchange',route);route();
+})();
+</script></body></html>
